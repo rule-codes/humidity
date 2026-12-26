@@ -1,4 +1,4 @@
-@frozen public enum Humidity {}
+public enum Humidity {}
 
 extension Humidity: Quantity.Kind {
     public static var dimension: Quantity.Dimension { Quantity.Dimension() }
